@@ -64,17 +64,17 @@ class LemonadeStand {
 }
 
 
-const temperature = 20 + Math.floor(Math.random() * 16);
+// const temperature = 20 + Math.floor(Math.random() * 16);
 
-const prices: Supplies = {
-    cups: 0.10,
-    ice: 0.10,
-    lemons: 0.30,
-    sugar: 0.20
-};
+// const prices: Supplies = {
+//     cups: 0.10,
+//     ice: 0.10,
+//     lemons: 0.30,
+//     sugar: 0.20
+// };
 
-console.log(`Temperature: ${temperature}°C`);
-console.log("Supply prices:", prices);
+// console.log(`Temperature: ${temperature}°C`);
+// console.log("Supply prices:", prices);
 const stand = new LemonadeStand();
 
 while (true) {

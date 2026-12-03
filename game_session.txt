@@ -1,0 +1,33 @@
+Script started on 2026-12-03 10:26:27-08:00 [COMMAND="npx tsx src/main.ts" TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="97" LINES="12"]
+[1G[0KTemperature: [33m26[39m
+Prices: cups $0.1, ice $0.1, lemons $0.3, sugar $0.2
+Cups: 1
+Ice: 2
+Lemons: 1
+Sugar: 2
+Cups sold: [33m1[39m
+Inventory: { cups: [33m0[39m, ice: [33m0[39m, lemons: [33m0[39m, sugar: [33m1[39m }
+Cash: [33m101[39m
+Next day? (y/n): y
+Temperature: [33m24[39m
+Prices: cups $0.1, ice $0.1, lemons $0.3, sugar $0.2
+Cups: 2
+Ice: 3
+Lemons: 2
+Sugar: 3
+Cups sold: [33m1[39m
+Inventory: { cups: [33m1[39m, ice: [33m1[39m, lemons: [33m1[39m, sugar: [33m3[39m }
+Cash: [33m101.30000000000001[39m
+Next day? (y/n): y
+Temperature: [33m22[39m
+Prices: cups $0.1, ice $0.1, lemons $0.3, sugar $0.2
+Cups: 3
+Ice: 3
+Lemons: 3
+Sugar: 3
+Cups sold: [33m2[39m
+Inventory: { cups: [33m2[39m, ice: [33m0[39m, lemons: [33m2[39m, sugar: [33m4[39m }
+Cash: [33m103.20000000000002[39m
+Next day? (y/n): n
+[1G[0K⠙[1G[0K
+Script done on 2026-12-03 10:26:39-08:00 [COMMAND_EXIT_CODE="0"]
