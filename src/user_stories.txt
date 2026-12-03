@@ -1,0 +1,5 @@
+As a player, I want to see the daily temperature so that I can estimate customer demand.
+
+As a player, I want to see the current supply prices so that I can plan my purchases.
+
+As a player, I want to see my remaining cash and inventory so that I can track my available resources.
