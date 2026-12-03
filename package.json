@@ -20,6 +20,10 @@
   "homepage": "https://github.com/ftorluccio/110-lab1#readme",
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "@types/readline-sync": "^1.4.8",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
   }
 }

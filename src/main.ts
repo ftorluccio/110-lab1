@@ -1,3 +1,5 @@
+import { question } from "readline-sync";
+
 type Supplies = {
     cups: number;
     ice: number;
@@ -73,4 +75,23 @@ const prices: Supplies = {
 
 console.log(`Temperature: ${temperature}°C`);
 console.log("Supply prices:", prices);
+const stand = new LemonadeStand();
 
+while (true) {
+    const temperature = 20 + Math.floor(Math.random() * 16);
+
+    console.log("Temperature:", temperature);
+    console.log("Prices: cups $0.1, ice $0.1, lemons $0.3, sugar $0.2");
+
+    stand.buySupplies("cups", Number(question("Cups: ")), 0.1);
+    stand.buySupplies("ice", Number(question("Ice: ")), 0.1);
+    stand.buySupplies("lemons", Number(question("Lemons: ")), 0.3);
+    stand.buySupplies("sugar", Number(question("Sugar: ")), 0.2);
+
+    console.log("Cups sold:", stand.sellLemonade(temperature));
+    console.log("Inventory:", stand.inventory);
+    console.log("Cash:", stand.cash);
+
+    if (question("Next day? (y/n): ") !== "y")
+        break;
+}
