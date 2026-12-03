@@ -23,4 +23,41 @@ class LemonadeStand {
     };
 
     readonly price = 2;
+
+    // stand.buySupplies("lemons", 10, 0.30);
+    // stand.buySupplies("sugar", 10, 0.30);
+    buySupplies(item: keyof Supplies, quantity: number, price: number): void {
+        const cost = quantity * price;
+
+        if (!Number.isInteger(quantity) || quantity < 0 || cost > this.cash) {
+            console.log("Invalid purchase");
+            return;
+        }
+
+        this.cash -= cost;
+        this.inventory[item] += quantity;
+    }
+
+
+    sellLemonade(temperature: number): number {
+        const demand = Math.max(0, temperature - 15);
+
+        const sold = Math.min(
+            demand,
+            Math.floor(this.inventory.cups / this.recipe.cups),
+            Math.floor(this.inventory.ice / this.recipe.ice),
+            Math.floor(this.inventory.lemons / this.recipe.lemons),
+            Math.floor(this.inventory.sugar / this.recipe.sugar)
+        );
+
+        this.inventory.cups -= sold * this.recipe.cups;
+        this.inventory.ice -= sold * this.recipe.ice;
+        this.inventory.lemons -= sold * this.recipe.lemons;
+        this.inventory.sugar -= sold * this.recipe.sugar;
+
+        this.cash += sold * this.price;
+
+        return sold;
+    }
 }
+
